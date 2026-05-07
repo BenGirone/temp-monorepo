@@ -1,5 +1,7 @@
 # Test Monorepo
 
+hello reader
+
 A pnpm workspaces monorepo.
 
 ## Packages
